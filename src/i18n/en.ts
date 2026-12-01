@@ -156,7 +156,7 @@ export const en = {
     email: 'shaymerdena@gmail.com',
     linksLabel: 'Find me elsewhere',
     links: [
-      { label: 'GitHub', url: 'https://galfksjlfka' },
+      { label: 'GitHub', url: 'https://github.com/shaimerdena' },
       { label: 'LinkedIn', url: 'https://www.linkedin.com/in/a-shaimerden/' },
       { label: 'Telegram', url: 'https://t.me/c1pher1c' },
     ],
