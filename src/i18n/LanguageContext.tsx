@@ -13,12 +13,35 @@ const LanguageContext = createContext<LanguageContextValue | null>(null);
 
 const STORAGE_KEY = 'portfolio-lang';
 
+const supportedLangs: readonly LanguageCode[] = ['kk', 'ru', 'en'];
+
+function isSupportedLang(value: unknown): value is LanguageCode {
+  return typeof value === 'string' && supportedLangs.includes(value as LanguageCode);
+}
+
+function readStoredLang(): LanguageCode | null {
+  try {
+    const stored = window.localStorage.getItem(STORAGE_KEY);
+    return isSupportedLang(stored) ? stored : null;
+  } catch {
+    return null;
+  }
+}
+
+function writeStoredLang(lang: LanguageCode): void {
+  try {
+    window.localStorage.setItem(STORAGE_KEY, lang);
+  } catch {
+    // Storage may be unavailable (private mode, blocked); switching still works in memory.
+  }
+}
+
 function detectInitialLang(): LanguageCode {
   if (typeof window !== 'undefined') {
-    const stored = window.localStorage.getItem(STORAGE_KEY);
-    if (stored && stored in dictionaries) return stored as LanguageCode;
+    const stored = readStoredLang();
+    if (stored) return stored;
     const nav = window.navigator.language.slice(0, 2).toLowerCase();
-    if (nav === 'kk' || nav === 'ru') return nav;
+    if (isSupportedLang(nav)) return nav;
   }
   return 'en';
 }
@@ -33,7 +56,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
   const setLang = useCallback((next: LanguageCode) => {
     setLangState(next);
-    window.localStorage.setItem(STORAGE_KEY, next);
+    writeStoredLang(next);
   }, []);
 
   const value = useMemo<LanguageContextValue>(

@@ -49,7 +49,7 @@ export function SectionHeading({ id, children }: { id: string; children: React.R
   return (
     <h2
       id={id}
-      className="text-sm font-medium uppercase tracking-[0.18em] text-stone-400"
+      className="text-sm font-medium uppercase tracking-[0.18em] text-stone-600"
     >
       {children}
     </h2>
@@ -70,7 +70,7 @@ export function Education() {
       <dl className="mt-8 grid gap-10 sm:grid-cols-3">
         {entries.map(({ label, title, detail }) => (
           <div key={label}>
-            <dt className="text-xs uppercase tracking-[0.14em] text-stone-400">{label}</dt>
+            <dt className="text-xs uppercase tracking-[0.14em] text-stone-600">{label}</dt>
             <dd className="mt-2">
               <p className="text-base font-medium text-stone-900">{title}</p>
               <p className="mt-1.5 text-sm leading-relaxed text-stone-600">{detail}</p>
@@ -106,7 +106,7 @@ export function Achievements() {
       <ul className="mt-8 grid gap-x-10 gap-y-6 sm:grid-cols-2">
         {t.achievements.items.map((achievement, i) => (
           <li key={`${achievement.title}-${i}`} className="border-t border-stone-200 pt-5">
-            <p className="text-xs uppercase tracking-[0.14em] text-stone-400">
+            <p className="text-xs uppercase tracking-[0.14em] text-stone-600">
               {achievement.year}
             </p>
             <h3 className="mt-2 text-base font-medium text-stone-900">{achievement.title}</h3>
@@ -140,7 +140,7 @@ export function Projects() {
                 <p className="mt-2 text-[15px] leading-relaxed text-stone-600">
                   {project.description}
                 </p>
-                <p className="mt-4 text-xs uppercase tracking-[0.14em] text-stone-400">
+                <p className="mt-4 text-xs uppercase tracking-[0.14em] text-stone-600">
                   {t.projects.techLabel}
                   <span className="ml-2 font-normal normal-case tracking-normal text-stone-600">
                     {project.tech.join(' · ')}
@@ -181,7 +181,7 @@ export function Skills() {
       <div className="mt-8 space-y-10">
         {groups.map(({ label, items }) => (
           <div key={label}>
-            <h3 className="text-xs uppercase tracking-[0.14em] text-stone-400">{label}</h3>
+            <h3 className="text-xs uppercase tracking-[0.14em] text-stone-600">{label}</h3>
             <ul className="mt-3 flex flex-wrap gap-2">
               {items.map((item, i) => (
                 <li
@@ -234,7 +234,7 @@ export function Plans() {
       <div className="mt-8 grid gap-10 sm:grid-cols-3">
         {groups.map(({ label, items }) => (
           <div key={label} className="border-t border-stone-200 pt-5">
-            <h3 className="text-xs uppercase tracking-[0.14em] text-stone-400">{label}</h3>
+            <h3 className="text-xs uppercase tracking-[0.14em] text-stone-600">{label}</h3>
             <ul className="mt-3 space-y-2">
               {items.map((item, i) => (
                 <li key={`${item}-${i}`} className="text-[15px] leading-relaxed text-stone-700">
@@ -260,7 +260,7 @@ export function Contact() {
       </p>
       <div className="mt-8 space-y-6">
         <div>
-          <h3 className="text-xs uppercase tracking-[0.14em] text-stone-400">
+          <h3 className="text-xs uppercase tracking-[0.14em] text-stone-600">
             {t.contact.emailLabel}
           </h3>
           <a
@@ -271,7 +271,7 @@ export function Contact() {
           </a>
         </div>
         <div>
-          <h3 className="text-xs uppercase tracking-[0.14em] text-stone-400">
+          <h3 className="text-xs uppercase tracking-[0.14em] text-stone-600">
             {t.contact.linksLabel}
           </h3>
           <ul className="mt-3 flex flex-wrap gap-x-6 gap-y-2">

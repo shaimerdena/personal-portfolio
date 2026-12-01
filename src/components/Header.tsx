@@ -43,12 +43,7 @@ export function Header() {
 
   const navItems = sectionIds.map((id) => ({
     id,
-    label:
-      id === 'home'
-        ? t.nav.home
-        : id === 'achievements'
-          ? t.sections.achievements
-          : t.sections[id as keyof typeof t.sections],
+    label: t.nav[id],
   }));
 
   return (

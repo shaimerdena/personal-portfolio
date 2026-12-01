@@ -1,7 +1,7 @@
 import { ArrowUp } from 'lucide-react';
 import { useLanguage } from '@/i18n/LanguageContext';
 
-const sectionIds = ['about', 'education', 'achievements', 'projects', 'skills', 'beyond', 'plans', 'contact'] as const;
+const navIds = ['about', 'education', 'achievements', 'projects', 'skills', 'beyond', 'plans', 'contact'] as const;
 
 export function Footer() {
   const { t } = useLanguage();
@@ -18,17 +18,17 @@ export function Footer() {
         </div>
 
         <nav aria-label={t.footer.navLabel} className="sm:text-right">
-          <h2 className="text-xs uppercase tracking-[0.14em] text-stone-400">
+          <h2 className="text-xs uppercase tracking-[0.14em] text-stone-600">
             {t.footer.navLabel}
           </h2>
           <ul className="mt-3 space-y-1.5">
-            {sectionIds.map((id) => (
+            {navIds.map((id) => (
               <li key={id}>
                 <a
                   href={`#${id}`}
                   className="text-sm text-stone-600 transition-colors hover:text-stone-900"
                 >
-                  {t.sections[id as keyof typeof t.sections]}
+                  {t.nav[id]}
                 </a>
               </li>
             ))}
@@ -37,7 +37,7 @@ export function Footer() {
       </div>
 
       <div className="mt-12 flex items-center justify-between border-t border-stone-100 pt-6">
-        <p className="text-xs text-stone-400">
+        <p className="text-xs text-stone-600">
           © {year} {t.hero.name}. {t.footer.copyright}
         </p>
         <a
