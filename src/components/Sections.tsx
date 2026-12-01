@@ -33,7 +33,7 @@ export function Hero() {
         </a>
       </div>
 
-      <div className="mt-16 border-t border-stone-200 pt-12 sm:mt-24">
+      <div id="about" className="mt-16 scroll-mt-20 border-t border-stone-200 pt-12 sm:mt-24">
         <h2 className="text-xl font-semibold tracking-tight text-stone-900">
           {t.hero.aboutTitle}
         </h2>
