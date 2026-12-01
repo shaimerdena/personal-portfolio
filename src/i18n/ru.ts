@@ -5,6 +5,7 @@ export const ru: Dictionary = {
     home: 'Главная',
     about: 'Обо мне',
     education: 'Образование',
+    achievements: 'Достижения',
     projects: 'Проекты',
     skills: 'Учёба и навыки',
     beyond: 'Не только IT',

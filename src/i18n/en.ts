@@ -3,6 +3,7 @@ export const en = {
     home: 'Home',
     about: 'About',
     education: 'Education',
+    achievements: 'Achievements',
     projects: 'Projects',
     skills: 'Learning & Skills',
     beyond: 'Beyond Technology',
@@ -10,7 +11,7 @@ export const en = {
     contact: 'Contact',
   },
   hero: {
-    name: 'Your Name',
+    name: 'Ayaulym Shaimerden',
     role: 'Information Systems Student',
     intro:
       'I am an Information Systems student. This website is a small, honest overview of who I am, what I study, what I build, and where I am heading.',

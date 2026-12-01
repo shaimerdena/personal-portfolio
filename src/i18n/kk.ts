@@ -5,6 +5,7 @@ export const kk: Dictionary = {
     home: 'Басты бет',
     about: 'Мен туралы',
     education: 'Білім',
+    achievements: 'Жетістіктер',
     projects: 'Жобалар',
     skills: 'Оқу және дағдылар',
     beyond: 'Технологиядан тыс',
