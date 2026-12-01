@@ -1,0 +1,33 @@
+@startuml
+left to right direction
+
+actor Visitor
+
+package "Personal Portfolio Website" {
+
+    component "User Interface" as UI
+
+    component "Navigation Component" as NAV
+
+    component "Content Sections" as CONTENT
+
+    component "Language Manager" as LANG
+
+    artifact "Localized Content Files\n(KZ / RU / EN)" as DATA
+
+    component "External Links" as LINKS
+}
+
+Visitor --> UI
+
+UI --> NAV
+UI --> CONTENT
+UI --> LANG
+
+NAV --> CONTENT : Navigate to sections
+
+LANG --> DATA : Load selected language
+LANG --> UI : Update displayed text
+
+CONTENT --> LINKS : Open external resources
+@enduml
