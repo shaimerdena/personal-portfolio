@@ -1,6 +1,7 @@
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import {
+  Achievements,
   Beyond,
   Contact,
   Education,
@@ -25,6 +26,7 @@ export default function App() {
         <main id="main" className="mx-auto max-w-5xl space-y-24 px-6 sm:px-8 sm:space-y-32">
           <Hero />
           <Education />
+          <Achievements />
           <Projects />
           <Skills />
           <Beyond />

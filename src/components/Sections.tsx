@@ -82,6 +82,44 @@ export function Education() {
   );
 }
 
+export function Achievements() {
+  const { t } = useLanguage();
+
+  if (t.achievements.items.length === 0) {
+    return (
+      <section
+        id="achievements"
+        aria-labelledby="achievements-heading"
+        className="scroll-mt-20"
+      >
+        <SectionHeading id="achievements-heading">{t.sections.achievements}</SectionHeading>
+        <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-stone-600">
+          {t.achievements.description}
+        </p>
+      </section>
+    );
+  }
+
+  return (
+    <section id="achievements" aria-labelledby="achievements-heading" className="scroll-mt-20">
+      <SectionHeading id="achievements-heading">{t.sections.achievements}</SectionHeading>
+      <ul className="mt-8 grid gap-x-10 gap-y-6 sm:grid-cols-2">
+        {t.achievements.items.map((achievement, i) => (
+          <li key={`${achievement.title}-${i}`} className="border-t border-stone-200 pt-5">
+            <p className="text-xs uppercase tracking-[0.14em] text-stone-400">
+              {achievement.year}
+            </p>
+            <h3 className="mt-2 text-base font-medium text-stone-900">{achievement.title}</h3>
+            <p className="mt-1.5 text-sm leading-relaxed text-stone-600">
+              {achievement.description}
+            </p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
 export function Projects() {
   const { t } = useLanguage();
 

@@ -22,6 +22,7 @@ export const en = {
   },
   sections: {
     education: 'Education',
+    achievements: 'Achievements',
     projects: 'Projects',
     skills: 'Learning & Skills',
     beyond: 'Beyond Technology',
@@ -66,6 +67,11 @@ export const en = {
         link: '',
       },
     ],
+  },
+  achievements: {
+    description:
+      'A selection of academic results, awards, certificates, and milestones. This section is being prepared.',
+    items: [] as { year: string; title: string; description: string }[],
   },
   skills: {
     technicalLabel: 'Technical skills',

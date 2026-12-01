@@ -24,6 +24,7 @@ export const kk: Dictionary = {
   },
   sections: {
     education: 'Білім',
+    achievements: 'Жетістіктер',
     projects: 'Жобалар',
     skills: 'Оқу және дағдылар',
     beyond: 'Технологиядан тыс',
@@ -68,6 +69,11 @@ export const kk: Dictionary = {
         link: '',
       },
     ],
+  },
+  achievements: {
+    description:
+      'Оқу нәтижелері, марапаттар, сертификаттар және маңызды кезеңдер. Бұл бөлім дайындалып жатыр.',
+    items: [],
   },
   skills: {
     technicalLabel: 'Техникалық дағдылар',

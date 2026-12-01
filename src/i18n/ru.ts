@@ -24,6 +24,7 @@ export const ru: Dictionary = {
   },
   sections: {
     education: 'Образование',
+    achievements: 'Достижения',
     projects: 'Проекты',
     skills: 'Учёба и навыки',
     beyond: 'Не только IT',
@@ -68,6 +69,11 @@ export const ru: Dictionary = {
         link: '',
       },
     ],
+  },
+  achievements: {
+    description:
+      'Учебные результаты, награды, сертификаты и важные вехи. Этот раздел готовится.',
+    items: [],
   },
   skills: {
     technicalLabel: 'Технические навыки',

@@ -8,6 +8,7 @@ const sectionIds = [
   'home',
   'about',
   'education',
+  'achievements',
   'projects',
   'skills',
   'beyond',
@@ -42,7 +43,12 @@ export function Header() {
 
   const navItems = sectionIds.map((id) => ({
     id,
-    label: id === 'home' ? t.nav.home : t.sections[id as keyof typeof t.sections],
+    label:
+      id === 'home'
+        ? t.nav.home
+        : id === 'achievements'
+          ? t.sections.achievements
+          : t.sections[id as keyof typeof t.sections],
   }));
 
   return (
@@ -61,12 +67,12 @@ export function Header() {
           {t.hero.name}
         </a>
 
-        <nav aria-label="Main" className="hidden items-center gap-6 lg:flex">
-          {navItems.slice(1, 7).map(({ id, label }) => (
+        <nav aria-label="Main" className="hidden items-center gap-4 xl:gap-5 lg:flex">
+          {navItems.slice(1).map(({ id, label }) => (
             <a
               key={id}
               href={`#${id}`}
-              className="text-[13px] text-stone-600 transition-colors hover:text-stone-900"
+              className="whitespace-nowrap text-[13px] text-stone-600 transition-colors hover:text-stone-900"
             >
               {label}
             </a>
