@@ -1,7 +1,7 @@
 import { ArrowUp } from 'lucide-react';
 import { useLanguage } from '@/i18n/LanguageContext';
 
-const sectionIds = ['about', 'education', 'projects', 'skills', 'beyond', 'plans', 'contact'] as const;
+const sectionIds = ['about', 'education', 'achievements', 'projects', 'skills', 'beyond', 'plans', 'contact'] as const;
 
 export function Footer() {
   const { t } = useLanguage();
